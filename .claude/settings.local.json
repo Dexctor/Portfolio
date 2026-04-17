@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -rf temp-project/.git)",
+      "Bash(shopt -s dotglob)",
+      "Bash(mv temp-project/* ./)",
+      "Bash(rmdir temp-project *)"
+    ]
+  }
+}
